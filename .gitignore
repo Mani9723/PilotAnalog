@@ -1,7 +1,29 @@
-/bin
-/GarminAnalog-settings.json
-/*.prg
-/*.prg.debug.xml
-/gen
-/internal-mir
-/mir
+# Garmin Connect IQ build artifacts
+bin/
+gen/
+mir/
+internal-mir/
+
+# Compiled applications
+*.prg
+*.prg.debug.xml
+*.iq
+*.mir
+
+# Developer signing keys
+*.der
+*.pem
+*.key
+
+# VS Code local settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.log
+*.tmp
+*.bak
