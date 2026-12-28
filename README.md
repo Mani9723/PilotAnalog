@@ -176,6 +176,15 @@ vary between builds and SDK versions.
 - [x] Dynamic sun and moon indicator
 - [x] Persistent solar caching
 
+## License
+
+Copyright © 2026 [Your Full Name]. All rights reserved.
+
+This project is proprietary software. Unauthorized reproduction,
+modification, redistribution or commercial use is prohibited.
+
+See [LICENSE](LICENSE) for additional details.
+
 ## Acknowledgements
 
 Developed using Garmin Connect IQ and Monkey C.
